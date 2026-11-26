@@ -1,0 +1,8 @@
+dataset,model,n_test,accuracy,f1_spam,false_positives,false_negatives
+SpamAssassin,Multinomial Naive Bayes,760,0.9921052631578947,0.9887218045112782,3,3
+SpamAssassin,Logistic Regression,760,0.9921052631578947,0.9887218045112782,3,3
+SpamAssassin,Linear SVM,760,0.9907894736842106,0.9868173258003766,3,4
+SpamAssassin,Random Forest,760,0.9881578947368421,0.9829867674858223,3,6
+SpamAssassin,Extra Trees,760,0.993421052631579,0.9906191369606003,3,2
+SpamAssassin,SGD Classifier,760,0.9868421052631579,0.981203007518797,5,5
+SpamAssassin,AURORA fusion (decided only),760,0.9986702127659575,,1,0

@@ -1,0 +1,3 @@
+Model,Accuracy (%)
+Multinomial Naive Bayes,95.93
+Logistic Regression,96.59

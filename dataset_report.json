@@ -1,0 +1,103 @@
+{
+  "availability": [
+    {
+      "dataset": "SpamAssassin",
+      "available": true,
+      "headers": "yes (raw messages)",
+      "expected_layout": "data/20030228_easy_ham/easy_ham/*  and  data/20030228_spam_2/spam_2/*  (raw RFC-822 files; easy_ham_2, hard_ham and spam are also picked up if present)",
+      "source": "https://spamassassin.apache.org/old/publiccorpus/"
+    },
+    {
+      "dataset": "Enron-Spam",
+      "available": false,
+      "headers": "no (pre-processed release carries only the subject line)",
+      "expected_layout": "data/enron_spam/enron1 ... enron6, each containing ham/ and spam/ folders of .txt files (pre-processed release: 'Subject: ...' line + body, no other headers). A CSV export with subject/message/label columns is also accepted.",
+      "source": "https://www2.aueb.gr/users/ion/data/enron-spam/  (Metsis, Androutsopoulos, Paliouras, CEAS 2006)"
+    },
+    {
+      "dataset": "CSDMC2010",
+      "available": false,
+      "headers": "yes (raw .eml messages)",
+      "expected_layout": "data/csdmc2010/TRAINING/*.eml  and  data/csdmc2010/SPAMTrain.label  (lines of '<label> <filename>')",
+      "source": "CSDMC2010 SPAM corpus (ICONIP 2010 data-mining competition; historically hosted at csmining.org - confirm the current download location)"
+    }
+  ],
+  "load_reports": [
+    {
+      "dataset": "SpamAssassin",
+      "available": true,
+      "source_path": "20030228_easy_ham/easy_ham; 20030228_spam_2/spam_2",
+      "files_seen": 3899,
+      "loaded": 3897,
+      "malformed": 0,
+      "empty": 0,
+      "skipped_other": 2,
+      "notes": [
+        "Skipped 2 non-email file(s) (e.g. 'cmds')."
+      ]
+    },
+    {
+      "dataset": "Enron-Spam",
+      "available": false,
+      "source_path": "",
+      "files_seen": 0,
+      "loaded": 0,
+      "malformed": 0,
+      "empty": 0,
+      "skipped_other": 0,
+      "notes": [
+        "Enron-Spam not found. See DATASET_INFO for the download source and layout."
+      ]
+    },
+    {
+      "dataset": "CSDMC2010",
+      "available": false,
+      "source_path": "",
+      "files_seen": 0,
+      "loaded": 0,
+      "malformed": 0,
+      "empty": 0,
+      "skipped_other": 0,
+      "notes": [
+        "CSDMC2010 not found. See DATASET_INFO for the download source and layout."
+      ]
+    }
+  ],
+  "cleaning": {
+    "rows_loaded": 3897,
+    "dropped_bad_label": 0,
+    "dropped_empty_text": 0,
+    "dropped_label_conflicts": 0,
+    "dropped_exact_duplicates": 97,
+    "cross_dataset_duplicate_texts": 0,
+    "rows_after_cleaning": 3800,
+    "template_groups": 3733,
+    "rows_in_multi_member_groups": 120
+  },
+  "unified_summary": [
+    {
+      "dataset": "SpamAssassin",
+      "ham": 2472,
+      "spam": 1328,
+      "total": 3800,
+      "emails_with_headers": 3800
+    }
+  ],
+  "dataset_info": {
+    "SpamAssassin": {
+      "source": "https://spamassassin.apache.org/old/publiccorpus/",
+      "expected_layout": "data/20030228_easy_ham/easy_ham/*  and  data/20030228_spam_2/spam_2/*  (raw RFC-822 files; easy_ham_2, hard_ham and spam are also picked up if present)",
+      "has_headers": "yes (raw messages)"
+    },
+    "Enron-Spam": {
+      "source": "https://www2.aueb.gr/users/ion/data/enron-spam/  (Metsis, Androutsopoulos, Paliouras, CEAS 2006)",
+      "expected_layout": "data/enron_spam/enron1 ... enron6, each containing ham/ and spam/ folders of .txt files (pre-processed release: 'Subject: ...' line + body, no other headers). A CSV export with subject/message/label columns is also accepted.",
+      "has_headers": "no (pre-processed release carries only the subject line)"
+    },
+    "CSDMC2010": {
+      "source": "CSDMC2010 SPAM corpus (ICONIP 2010 data-mining competition; historically hosted at csmining.org - confirm the current download location)",
+      "expected_layout": "data/csdmc2010/TRAINING/*.eml  and  data/csdmc2010/SPAMTrain.label  (lines of '<label> <filename>')",
+      "has_headers": "yes (raw .eml messages)"
+    }
+  }
+}

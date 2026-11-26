@@ -1,0 +1,27 @@
+{
+  "config": {
+    "tau_spam": 0.95,
+    "tau_ham": 0.125,
+    "delta_max": 0.5,
+    "mu_max": 0.3333333333333333,
+    "risk_guard": null,
+    "weighting_lambda": 100.0
+  },
+  "weights": {
+    "Multinomial Naive Bayes": 0.12049255995701552,
+    "Logistic Regression": 0.15163516382403391,
+    "Linear SVM": 0.2926997853181121,
+    "Random Forest": 0.13732457986117014,
+    "Extra Trees": 0.20443238614071782,
+    "SGD Classifier": 0.09341552489895048
+  },
+  "calibration_logloss": {
+    "Multinomial Naive Bayes": 0.009887007789110435,
+    "Logistic Regression": 0.007588113891826759,
+    "Linear SVM": 0.001011413265963573,
+    "Random Forest": 0.008579414670652293,
+    "Extra Trees": 0.00460051496146334,
+    "SGD Classifier": 0.012432312359435475
+  },
+  "tuning": {}
+}

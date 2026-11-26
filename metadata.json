@@ -1,0 +1,55 @@
+{
+  "method": "AURORA-Mail",
+  "trained_at": "2026-11-17 06:07:57",
+  "seed": 42,
+  "datasets_used": [
+    "SpamAssassin"
+  ],
+  "n_emails": 3800,
+  "split_sizes": {
+    "train": 2280,
+    "calibration": 760,
+    "test": 760
+  },
+  "split_counts": [
+    {
+      "dataset": "SpamAssassin",
+      "label": "ham",
+      "train": 1483,
+      "calibration": 495,
+      "test": 494
+    },
+    {
+      "dataset": "SpamAssassin",
+      "label": "spam",
+      "train": 797,
+      "calibration": 265,
+      "test": 266
+    }
+  ],
+  "selected_best_single_model_by_test_accuracy": "Extra Trees",
+  "cost_model": {
+    "cost_fp": 5.0,
+    "cost_fn": 2.0,
+    "cost_review": 0.25
+  },
+  "numpy": "2.5.4",
+  "pandas": "3.0.6",
+  "platform": "Linux-6.18.44-fc-v553-x86_64-with-glibc2.39",
+  "train_seconds_total": 128.1,
+  "sklearn_version": "1.9.1",
+  "python": "3.12.3",
+  "feature_set": "full",
+  "model_names": [
+    "Multinomial Naive Bayes",
+    "Logistic Regression",
+    "Linear SVM",
+    "Random Forest",
+    "Extra Trees",
+    "SGD Classifier"
+  ],
+  "families": [
+    "linear",
+    "tree"
+  ]
+}

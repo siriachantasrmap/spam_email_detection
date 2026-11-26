@@ -1,0 +1,8 @@
+# Versions match the project's original .venv
+scikit-learn==1.9.1
+pandas==3.0.6
+numpy>=2.4
+scipy>=1.17
+matplotlib>=3.10
+joblib>=1.5
+streamlit>=1.50

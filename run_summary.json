@@ -1,0 +1,57 @@
+{
+  "method": "AURORA-Mail",
+  "trained_at": "2026-11-17 06:07:57",
+  "seed": 42,
+  "datasets_used": [
+    "SpamAssassin"
+  ],
+  "n_emails": 3800,
+  "split_sizes": {
+    "train": 2280,
+    "calibration": 760,
+    "test": 760
+  },
+  "split_counts": [
+    {
+      "dataset": "SpamAssassin",
+      "label": "ham",
+      "train": 1483,
+      "calibration": 495,
+      "test": 494
+    },
+    {
+      "dataset": "SpamAssassin",
+      "label": "spam",
+      "train": 797,
+      "calibration": 265,
+      "test": 266
+    }
+  ],
+  "selected_best_single_model_by_test_accuracy": "Extra Trees",
+  "cost_model": {
+    "cost_fp": 5.0,
+    "cost_fn": 2.0,
+    "cost_review": 0.25
+  },
+  "numpy": "2.5.4",
+  "pandas": "3.0.6",
+  "platform": "Linux-6.18.44-fc-v553-x86_64-with-glibc2.39",
+  "train_seconds_total": 128.1,
+  "fusion_config": {
+    "tau_spam": 0.95,
+    "tau_ham": 0.125,
+    "delta_max": 0.5,
+    "mu_max": 0.3333333333333333,
+    "risk_guard": null,
+    "weighting_lambda": 100.0
+  },
+  "fusion_weights": {
+    "Multinomial Naive Bayes": 0.12049255995701552,
+    "Logistic Regression": 0.15163516382403391,
+    "Linear SVM": 0.2926997853181121,
+    "Random Forest": 0.13732457986117014,
+    "Extra Trees": 0.20443238614071782,
+    "SGD Classifier": 0.09341552489895048
+  },
+  "tuning": {}
+}
